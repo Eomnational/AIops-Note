@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8a9c23933aa99635",
+            "id": "8e0897d7559a0bf9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ether.fi开卡攻略.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "ether.fi开卡攻略"
+              "title": "新标签页"
             }
           }
         ]
@@ -192,10 +188,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8a9c23933aa99635",
+  "active": "8e0897d7559a0bf9",
   "lastOpenFiles": [
-    "QQ20261121-151617.png",
     "ether.fi开卡攻略.md",
+    "QQ20261121-151617.png",
     "解答.md",
     "一、云原生.md",
     "picture/QQ_1777098292291.png",
